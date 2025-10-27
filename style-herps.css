@@ -1,0 +1,25 @@
+body {
+    background-color: rgb(158, 158, 158);
+}
+.div {
+    max-width: 500px;
+    margin: auto;
+}
+.middle {
+    display: flex;
+    flex-direction: row-reverse;
+}
+.header {
+    background-color: rgb(13, 41, 90);
+}
+.aside {
+    background-color: rgb(19, 84, 144);
+    padding: 10px;
+    margin-left: 15px;
+}
+.main {
+    background-color: rgb(23, 141, 187);
+}
+.footer {
+    background-color: rgb(25, 200, 227);
+}
